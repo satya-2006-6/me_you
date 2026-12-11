@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16090e">
+  <meta name="description" content="A little birthday world, created only for Nannu.">
+  <title>HAPPY BIRTHDAY NANNU ❤️💓</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="floating-decor" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#page-1" aria-label="Go to the beginning">L <span>♥</span></a>
+    <div class="topbar-right">
+      <div class="progress-label" aria-live="polite"><span id="current-page">01</span><i></i><span>07</span></div>
+      <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+        <span class="music-icon" aria-hidden="true">♫</span><span id="music-label">Play music</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="experience">
+    <section class="page page-welcome active" id="page-1" aria-labelledby="welcome-title">
+      <div class="welcome-layout">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SOMETHING FOR YOU <span class="eyebrow-line"></span></p>
+          <h1 id="welcome-title">Happy Birthday<br><em>Nannu</em> <span class="title-heart">♥</span></h1>
+          <p class="welcome-subtitle">A little world, created only for you.</p>
+          <button class="button button-gold" id="open-surprise" type="button"><span>Open my surprise</span><span aria-hidden="true">↗</span></button>
+          <p class="tiny-note">Made with love, just for your day</p>
+        </div>
+        <button class="envelope-scene envelope-trigger" id="letter-surprise" type="button" aria-label="Open the love question">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✧</div>
+          <div class="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter-preview"><span>For my</span><strong>Nannu</strong><i>♥</i></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="wax-seal">♥</div>
+          </button>
+          <span class="envelope-caption">A letter from my heart</span>
+        </div>
+      </div>
+      <span class="page-watermark">01 / A BEGINNING</span>
+    </section>
+
+    <section class="page page-birthday" id="page-2" aria-labelledby="birthday-title" aria-hidden="true">
+      <div class="birthday-sparkles" aria-hidden="true"></div>
+      <div class="section-heading">
+        <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+        <h2 id="birthday-title">Happiest Birthday,<br><em>Nannu!</em></h2>
+        <p>May this year be as wonderful as the way you make my world feel.</p>
+      </div>
+      <div class="birthday-layout">
+        <div class="cake-stage">
+          <div class="balloon balloon-one"><i></i></div><div class="balloon balloon-two"><i></i></div><div class="balloon balloon-three"><i></i></div>
+          <div class="cake">
+            <div class="candles" aria-label="Three lit candles">
+              <span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span>
+            </div>
+            <div class="cake-top"></div><div class="cake-layer layer-top"></div><div class="cake-layer layer-bottom"></div><div class="cake-plate"></div>
+            <div class="cake-berries">✦　♥　✦</div>
+          </div>
+          <div class="confetti-field" aria-hidden="true"></div>
+        </div>
+        <div class="birthday-note">
+          <span class="quote-mark">“</span>
+          <p>I hope you feel celebrated today in all the little ways that matter. Thank you for being someone who makes ordinary moments brighter just by being there. I hope the year ahead brings you laughter, good surprises, and every reason to feel proud of the person you are.</p>
+          <p class="note-signature">You deserve the very best. <span>♥</span></p>
+          <button class="button button-outline" id="blow-candles" type="button">Make a wish &amp; blow out the candles <span aria-hidden="true">✦</span></button>
+          <p class="candle-message" id="candle-message" aria-live="polite"></p>
+        </div>
+      </div>
+      <span class="page-watermark">02 / YOUR DAY</span>
+    </section>
+
+    <section class="page page-memories" id="page-3" aria-labelledby="memories-title" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2 id="memories-title">Our <em>memories</em></h2>
+        <p>One moment I'll always keep close.</p>
+      </div>
+      <div class="memory-grid">
+        <article class="memory-card">
+          <label class="photo-frame" for="photo-1"><span class="photo-art art-sunset"><img class="memory-photo" src="assets/nannu-memory.png" alt="An anime-style couple taking a selfie beneath leafy trees"></span><span class="upload-hint">＋ Replace this photo</span><input id="photo-1" class="photo-input" type="file" accept="image/*" aria-label="Choose a different memory photo"></label>
+          <p>A little us, beneath the trees <span>♥</span></p>
+        </article>
+      </div>
+      <p class="gallery-tip">Tap the frame to add your favorite photo.</p>
+      <span class="page-watermark">03 / OUR LITTLE WORLD</span>
+    </section>
+
+    <section class="page page-letter" id="page-4" aria-labelledby="letter-title" aria-hidden="true">
+      <div class="letter-decoration" aria-hidden="true">♥</div>
+      <div class="letter-wrap">
+        <p class="eyebrow">SOME THINGS ARE BETTER SAID FROM THE HEART</p>
+        <article class="letter-paper">
+          <div class="letter-topline"><span>✦ &nbsp; A NOTE FOR YOU &nbsp; ✦</span><span>With love, always</span></div>
+          <h2 id="letter-title">My dearest <em>Nannu,</em></h2>
+          <div class="letter-body" id="letter-body" aria-live="polite"></div>
+          <p class="letter-signoff">All my love, <span>Your girl <b>♥</b></span></p>
+          <button class="replay-letter" id="replay-letter" type="button" aria-label="Replay the letter">↻ <span>Read it again</span></button>
+        </article>
+      </div>
+      <span class="page-watermark">04 / FROM MY HEART</span>
+    </section>
+
+    <section class="page page-special" id="page-5" aria-labelledby="special-title" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">IN CASE YOU EVER FORGET</p>
+        <h2 id="special-title">A few reasons<br><em>you're you</em></h2>
+        <p>Not a complete list. Just a few things I hope you know.</p>
+      </div>
+      <div class="reason-grid">
+        <article class="reason-card"><span class="reason-number">01</span><span class="reason-icon">☀</span><h3>Your warmth</h3><p>You have a way of making people feel welcome and at ease. I feel lucky to be one of them.</p></article>
+        <article class="reason-card"><span class="reason-number">02</span><span class="reason-icon">✧</span><h3>Your kind heart</h3><p>The care you show, even in small things, says so much about the person you are.</p></article>
+        <article class="reason-card"><span class="reason-number">03</span><span class="reason-icon">☺</span><h3>Your laugh</h3><p>It is impossible not to smile when you do. That sound has a way of fixing my day.</p></article>
+        <article class="reason-card"><span class="reason-number">04</span><span class="reason-icon">∞</span><h3>The way you listen</h3><p>You make space for what I feel, and that kind of understanding means more than I can say.</p></article>
+        <article class="reason-card"><span class="reason-number">05</span><span class="reason-icon">♡</span><h3>How you show up</h3><p>Your effort and thoughtfulness never go unnoticed. I notice, and I am grateful.</p></article>
+        <article class="reason-card"><span class="reason-number">06</span><span class="reason-icon">✦</span><h3>Simply being you</h3><p>I don't need a grand reason. The person you are is already someone I cherish.</p></article>
+      </div>
+      <span class="page-watermark">05 / ALL THE LITTLE THINGS</span>
+    </section>
+
+    <section class="page page-proposal" id="page-6" aria-labelledby="proposal-title" aria-hidden="true">
+      <div class="proposal-glow" aria-hidden="true"></div>
+      <div class="rose rose-left" aria-hidden="true"><span>✿</span><i></i></div>
+      <div class="rose rose-right" aria-hidden="true"><span>✿</span><i></i></div>
+      <div class="proposal-content">
+        <p class="eyebrow">ONE LITTLE QUESTION, WITH A LOT OF LOVE</p>
+        <div class="proposal-heart" aria-hidden="true">♥</div>
+        <h2 id="proposal-title">Nannu, there's something<br>I want to ask you...</h2>
+        <p class="proposal-question">Will you be my special person,<br><em>today and always?</em> <span>♥</span></p>
+        <div class="proposal-actions">
+          <button class="button button-gold" id="answer-yes" type="button">Yes, with all my heart <span>♥</span></button>
+          <button class="button button-quiet" id="answer-time" type="button">I need time</button>
+        </div>
+        <p class="proposal-response" id="proposal-response" aria-live="polite"></p>
+      </div>
+      <div class="heart-celebration" id="heart-celebration" aria-hidden="true"></div>
+      <span class="page-watermark">06 / A QUESTION FOR YOU</span>
+    </section>
+
+    <section class="page page-finale" id="page-7" aria-labelledby="finale-title" aria-hidden="true">
+      <div class="finale-stars" aria-hidden="true"></div>
+      <div class="finale-content">
+        <p class="eyebrow">THE DAY IS YOURS. THE LOVE IS, TOO.</p>
+        <div class="finale-crown" aria-hidden="true">✦</div>
+        <h2 id="finale-title">Happy Birthday<br><em>once again, Nannu!</em></h2>
+        <div class="finale-divider"><span>♥</span></div>
+        <p class="finale-message">Whatever tomorrow brings, I hope you always find reasons to smile. You deserve all the happiness in this world.</p>
+        <p class="finale-signature">With all my love,<br><em>from your special girl.</em> <span>♥</span></p>
+        <button class="button button-outline restart-button" id="restart" type="button">Keep this little world close <span>↻</span></button>
+      </div>
+      <span class="page-watermark">07 / ALWAYS WITH LOVE</span>
+    </section>
+  </main>
+
+  <dialog class="love-modal" id="love-modal" aria-labelledby="love-question" aria-describedby="love-intro">
+    <div class="love-card">
+      <button class="modal-close" id="close-love-modal" type="button" aria-label="Close question">×</button>
+      <div class="ribbon-banner">A LITTLE QUESTION</div>
+      <p class="love-intro" id="love-intro">I tucked this inside just for you...</p>
+      <h2 id="love-question">Do you love me?</h2>
+      <p class="love-response" id="love-response" aria-live="polite"></p>
+      <div class="love-actions" id="love-actions">
+        <button class="button button-gold" id="love-yes" type="button">Yes, I do <span>♥</span></button>
+        <button class="button button-quiet" id="love-no" type="button">No</button>
+      </div>
+      <button class="button button-outline love-done" id="love-done" type="button" hidden>Keep this little secret close <span>✦</span></button>
+    </div>
+  </dialog>
+  <dialog class="love-modal" id="no-choice-modal" aria-labelledby="no-choice-title" aria-describedby="no-choice-copy">
+    <div class="love-card no-choice-card">
+      <button class="modal-close" id="close-no-choice" type="button" aria-label="Close question">×</button>
+      <div class="ribbon-banner">ONE MORE TINY THING</div>
+      <div class="no-choice-emoji" aria-hidden="true">😜</div>
+      <h2 id="no-choice-title">You have no option!</h2>
+      <p class="love-response" id="no-choice-copy">Just teasing—you can close this anytime. If you feel like saying yes, tap below. 💖</p>
+      <button class="button button-gold" id="love-yes-anyway" type="button">Okay, yes! <span>♥</span></button>
+      <button class="button button-outline love-done" id="no-choice-done" type="button" hidden>Close this little secret <span>✦</span></button>
+    </div>
+  </dialog>
+
+  <nav class="page-navigation" aria-label="Page navigation">
+    <button class="nav-button previous" id="previous-page" type="button" aria-label="Previous page" disabled><span aria-hidden="true">←</span> <span class="nav-word">Previous</span></button>
+    <div class="page-dots" aria-label="Go to a page">
+      <button type="button" class="page-dot active" data-page="0" aria-label="Go to page 1" aria-current="page"></button>
+      <button type="button" class="page-dot" data-page="1" aria-label="Go to page 2"></button>
+      <button type="button" class="page-dot" data-page="2" aria-label="Go to page 3"></button>
+      <button type="button" class="page-dot" data-page="3" aria-label="Go to page 4"></button>
+      <button type="button" class="page-dot" data-page="4" aria-label="Go to page 5"></button>
+      <button type="button" class="page-dot" data-page="5" aria-label="Go to page 6"></button>
+      <button type="button" class="page-dot" data-page="6" aria-label="Go to page 7"></button>
+    </div>
+    <button class="nav-button next" id="next-page" type="button"><span class="nav-word">Next</span> <span aria-hidden="true">→</span></button>
+  </nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
